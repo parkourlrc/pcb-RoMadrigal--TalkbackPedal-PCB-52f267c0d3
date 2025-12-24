@@ -1,5 +1,20 @@
-(kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
-  (paper "A4")
-  (lib_symbols)
-  (symbol_instances)
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "10341295-a523-45f9-9dd3-0c02ae06cc09")
+	(paper "A4")
+	(title_block
+		(title "Talkback Pedal - TB01")
+		(date "2025-12-23")
+		(rev "1.0")
+		(company "Diseñado por: Rodrigo Madrigal Montes")
+		(comment 1 "Pedal Talkback con un canal de entrada y dos canales de salida")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
 )
