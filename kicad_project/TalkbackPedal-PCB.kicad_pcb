@@ -2932,7 +2932,7 @@
 		(layer "Edge.Cuts")
 		(uuid "e73f67d7-3f79-4b52-b0e8-3b5eaf662a5b")
 	)
-	(gr_text "TB1 - Talkback Pedal"
+	(gr_text "Talkback Pedal - TB1"
 		(at 99.32 70.86 0)
 		(layer "F.SilkS")
 		(uuid "750017cf-6f5c-4007-8715-ae0374b11087")

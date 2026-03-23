@@ -3,13 +3,16 @@
 	(generator "eeschema")
 	(generator_version "8.0")
 	(uuid "10341295-a523-45f9-9dd3-0c02ae06cc09")
-	(paper "A4")
+	(paper "User" 182.88 102.87)
 	(title_block
-		(title "Talkback Pedal - TB01")
-		(date "2025-12-23")
+		(title "Talkback Pedal - TB1")
+		(date "2026-03-23")
 		(rev "1.0")
 		(company "Diseñado por: Rodrigo Madrigal Montes")
-		(comment 1 "Pedal Talkback con un canal de entrada y dos canales de salida")
+		(comment 1 "  \"TALK\", y al dejar de presionar el pedal la señal del micrófono vuelve a \"OUT\"")
+		(comment 2 "- Mientras el pedal esté presionado, la señal del micrófono ahora saldrá por el puerto")
+		(comment 3 "- La señal de audio del micrófono estará saliendo constantemente por el puerto \"OUT\"")
+		(comment 4 "El funcionamiento del pedal es el siguiente:")
 	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x03"
@@ -881,12 +884,12 @@
 		)
 	)
 	(no_connect
-		(at 101.6 77.47)
+		(at 148.59 20.32)
 		(uuid "a9cae38e-fbad-4f90-9c36-95b3e828b30c")
 	)
 	(wire
 		(pts
-			(xy 146.05 80.01) (xy 147.32 80.01)
+			(xy 102.87 24.13) (xy 104.14 24.13)
 		)
 		(stroke
 			(width 0)
@@ -896,7 +899,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 74.93) (xy 69.85 74.93)
+			(xy 40.64 19.05) (xy 39.37 19.05)
 		)
 		(stroke
 			(width 0)
@@ -906,7 +909,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 82.55) (xy 120.65 82.55)
+			(xy 74.93 26.67) (xy 76.2 26.67)
 		)
 		(stroke
 			(width 0)
@@ -916,7 +919,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 82.55) (xy 69.85 82.55)
+			(xy 40.64 26.67) (xy 39.37 26.67)
 		)
 		(stroke
 			(width 0)
@@ -926,7 +929,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 77.47) (xy 146.05 77.47)
+			(xy 104.14 21.59) (xy 102.87 21.59)
 		)
 		(stroke
 			(width 0)
@@ -936,7 +939,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 107.95) (xy 96.52 107.95)
+			(xy 41.91 55.88) (xy 44.45 55.88)
 		)
 		(stroke
 			(width 0)
@@ -946,7 +949,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 123.19) (xy 96.52 123.19)
+			(xy 41.91 71.12) (xy 44.45 71.12)
 		)
 		(stroke
 			(width 0)
@@ -956,7 +959,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 118.11) (xy 96.52 118.11)
+			(xy 41.91 66.04) (xy 44.45 66.04)
 		)
 		(stroke
 			(width 0)
@@ -966,7 +969,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 77.47) (xy 71.12 77.47)
+			(xy 39.37 21.59) (xy 40.64 21.59)
 		)
 		(stroke
 			(width 0)
@@ -976,7 +979,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 80.01) (xy 120.65 80.01)
+			(xy 74.93 24.13) (xy 76.2 24.13)
 		)
 		(stroke
 			(width 0)
@@ -986,7 +989,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 80.01) (xy 71.12 80.01)
+			(xy 39.37 24.13) (xy 40.64 24.13)
 		)
 		(stroke
 			(width 0)
@@ -996,7 +999,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 77.47) (xy 96.52 80.01)
+			(xy 148.59 25.4) (xy 151.13 25.4)
 		)
 		(stroke
 			(width 0)
@@ -1006,7 +1009,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 82.55) (xy 147.32 82.55)
+			(xy 102.87 26.67) (xy 104.14 26.67)
 		)
 		(stroke
 			(width 0)
@@ -1016,7 +1019,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 77.47) (xy 99.06 80.01)
+			(xy 148.59 22.86) (xy 151.13 22.86)
 		)
 		(stroke
 			(width 0)
@@ -1026,7 +1029,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 120.65) (xy 83.82 120.65)
+			(xy 29.21 68.58) (xy 31.75 68.58)
 		)
 		(stroke
 			(width 0)
@@ -1036,7 +1039,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 77.47) (xy 120.65 77.47)
+			(xy 74.93 21.59) (xy 76.2 21.59)
 		)
 		(stroke
 			(width 0)
@@ -1046,7 +1049,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 113.03) (xy 96.52 113.03)
+			(xy 41.91 60.96) (xy 44.45 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1056,7 +1059,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 110.49) (xy 83.82 110.49)
+			(xy 29.21 58.42) (xy 31.75 58.42)
 		)
 		(stroke
 			(width 0)
@@ -1064,9 +1067,153 @@
 		)
 		(uuid "f3e0f4fb-0e3d-4999-bdad-a454b8ceb4f0")
 	)
+	(rectangle
+		(start 15.24 46.99)
+		(end 59.69 87.63)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 1a077dce-b62c-44a5-a627-7b5448ca4ba2)
+	)
+	(rectangle
+		(start 121.92 15.24)
+		(end 167.64 44.45)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 40e3c171-d33f-42de-85c9-066307e7b343)
+	)
+	(rectangle
+		(start 15.24 15.24)
+		(end 59.69 44.45)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 78f01329-007d-4a77-b58f-43a4f89211fc)
+	)
+	(rectangle
+		(start 63.5 15.24)
+		(end 118.11 44.45)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid ffc58f48-fd3a-4959-84c4-874781ea3a95)
+	)
+	(text "Entrada de micrófono"
+		(exclude_from_sim no)
+		(at 29.21 32.258 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "0c703bc0-2617-4d55-a6f6-9a0dd9740e7d")
+	)
+	(text "Switch principal del pedal, al presionarlo\nla señal de entrada \"Microphone\" pasa de \nestar en \"Out\" para estar en \"Talk\""
+		(exclude_from_sim no)
+		(at 16.51 83.312 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "221f67c9-4ac9-40d0-a63f-9bf277ff994d")
+	)
+	(text "Cumple la función de cambiar el pin de\ntierra entre el pin 1 del micrófono y la\ntierra física de la carcasa metálica del\npedal"
+		(exclude_from_sim no)
+		(at 124.206 38.354 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "4df817e6-a81f-45be-a5ba-465caac18cc6")
+	)
+	(text "Salidas de Out y Talkback"
+		(exclude_from_sim no)
+		(at 80.518 32.766 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "76a6468e-8025-41ed-9830-53a5012ca6e4")
+	)
+	(text "Switch de cambio salida de audio"
+		(exclude_from_sim no)
+		(at 36.576 77.47 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "a5cd4771-d933-44e5-93d7-3db3922950b6")
+	)
+	(text "Se tiene los tres pines del conector XLR\nhembra del micrófono, y un pin adicional\npara la tierra física que sería la carcasa\nmetálica del pedal"
+		(exclude_from_sim no)
+		(at 16.51 38.608 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "c36522d9-15ef-4c9f-8943-ac3cb0424e82")
+	)
+	(text "Switch Ground/Lift"
+		(exclude_from_sim no)
+		(at 135.128 31.496 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+		)
+		(uuid "c7373fde-c2a0-4bf5-bf3b-d0c4174ef8b3")
+	)
+	(text "Se tiene que la salida audio de \"Out\" está siempre \nactiva recibiendo la señal del micrófono, hasta que\nse presiona el pedal, en ese momento la señal del \nmicrófono pasa a estar en la salida de audio \"Talk\""
+		(exclude_from_sim no)
+		(at 65.024 38.862 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left)
+		)
+		(uuid "d698fa15-5bf2-4129-a383-962c30a652f8")
+	)
 	(global_label "Mic3"
 		(shape input)
-		(at 81.28 120.65 180)
+		(at 29.21 68.58 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1076,7 +1223,7 @@
 		)
 		(uuid "06f0c2ab-0841-4cc8-95aa-a015eb6bf84b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.9405 120.65 0)
+			(at 21.8705 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1088,7 +1235,7 @@
 	)
 	(global_label "Out2"
 		(shape input)
-		(at 146.05 80.01 180)
+		(at 102.87 24.13 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1098,7 +1245,7 @@
 		)
 		(uuid "4b48feeb-0420-4cb9-b7e2-b3d1b06fab6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.6501 80.01 0)
+			(at 95.4701 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1110,7 +1257,7 @@
 	)
 	(global_label "Talk3"
 		(shape input)
-		(at 119.38 82.55 180)
+		(at 74.93 26.67 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1120,7 +1267,7 @@
 		)
 		(uuid "53a45346-a444-48f6-8726-59b41e726a64")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.3754 82.55 0)
+			(at 66.9254 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1132,7 +1279,7 @@
 	)
 	(global_label "Mic1"
 		(shape input)
-		(at 146.05 77.47 180)
+		(at 102.87 21.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1142,7 +1289,7 @@
 		)
 		(uuid "7ac36163-0fdd-4ef5-a3cb-67f5f73bde6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.7105 77.47 0)
+			(at 95.5305 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1154,7 +1301,7 @@
 	)
 	(global_label "Talk3"
 		(shape output)
-		(at 96.52 118.11 0)
+		(at 44.45 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1163,7 +1310,7 @@
 		)
 		(uuid "87534909-9d10-446d-a643-8ddb6030700d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.8595 96.52 0)
+			(at 51.7895 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1175,7 +1322,7 @@
 	)
 	(global_label "Mic2"
 		(shape input)
-		(at 81.28 110.49 180)
+		(at 29.21 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1185,7 +1332,7 @@
 		)
 		(uuid "9e5bae63-0792-4223-81a4-b27649358d00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.9405 110.49 0)
+			(at 21.8705 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1197,7 +1344,7 @@
 	)
 	(global_label "Out3"
 		(shape input)
-		(at 146.05 82.55 180)
+		(at 102.87 26.67 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1207,7 +1354,7 @@
 		)
 		(uuid "a4ee69dd-8478-4b2b-b2d7-6fb1bbbfa7d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.6501 82.55 0)
+			(at 95.4701 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1219,7 +1366,7 @@
 	)
 	(global_label "Talk2"
 		(shape input)
-		(at 119.38 80.01 180)
+		(at 74.93 24.13 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1229,7 +1376,7 @@
 		)
 		(uuid "a7dfa207-7f2a-44d7-a3a5-4192015a0829")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.3754 80.01 0)
+			(at 66.9254 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1241,29 +1388,29 @@
 	)
 	(global_label "MicGND"
 		(shape input)
-		(at 99.06 80.01 270)
+		(at 151.13 22.86 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "af199fb4-d463-40ed-a5f7-566509056e70")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.06 90.0105 90)
+			(at 161.1305 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "Out2"
 		(shape output)
-		(at 96.52 113.03 0)
+		(at 44.45 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1272,7 +1419,7 @@
 		)
 		(uuid "b09ce60a-e68f-4d58-9cd8-2d9744672a4e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.8595 91.44 0)
+			(at 51.7895 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1284,29 +1431,29 @@
 	)
 	(global_label "Mic1"
 		(shape input)
-		(at 96.52 80.01 270)
+		(at 151.13 25.4 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b1803191-3023-44a6-87ab-de32c170b3f1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 87.3495 90)
+			(at 158.4695 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 				(hide yes)
 			)
 		)
 	)
 	(global_label "Talk2"
 		(shape output)
-		(at 96.52 107.95 0)
+		(at 44.45 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1315,7 +1462,7 @@
 		)
 		(uuid "b6f81b02-014e-4f6f-9816-b62b9667ea39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.8595 86.36 0)
+			(at 51.7895 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1327,7 +1474,7 @@
 	)
 	(global_label "Out3"
 		(shape output)
-		(at 96.52 123.19 0)
+		(at 44.45 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1336,7 +1483,7 @@
 		)
 		(uuid "d7f04b0e-7ca4-41c8-a87f-e72d0eca1c02")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.8595 101.6 0)
+			(at 51.7895 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1348,7 +1495,7 @@
 	)
 	(global_label "Mic1"
 		(shape input)
-		(at 119.38 77.47 180)
+		(at 74.93 21.59 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1358,7 +1505,7 @@
 		)
 		(uuid "e0aae3b7-5710-43f6-90ca-a826ae5dcf24")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 112.0405 77.47 0)
+			(at 67.5905 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1370,7 +1517,7 @@
 	)
 	(global_label "Mic2"
 		(shape output)
-		(at 71.12 80.01 0)
+		(at 40.64 24.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1379,7 +1526,7 @@
 		)
 		(uuid "e2517fee-f3b8-4df3-b7eb-9d9ccff94863")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.4595 58.42 0)
+			(at 47.9795 2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1391,7 +1538,7 @@
 	)
 	(global_label "MicGND"
 		(shape output)
-		(at 71.12 74.93 0)
+		(at 40.64 19.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1400,7 +1547,7 @@
 		)
 		(uuid "ec7b718f-1ab9-445c-b920-a44c5c3e9ad7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.4595 53.34 0)
+			(at 47.9795 -2.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1412,7 +1559,7 @@
 	)
 	(global_label "Mic3"
 		(shape output)
-		(at 71.12 77.47 0)
+		(at 40.64 21.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1421,7 +1568,7 @@
 		)
 		(uuid "f9414d2f-0593-4d08-bf08-1476f6dc696e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.4595 55.88 0)
+			(at 47.9795 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1433,7 +1580,7 @@
 	)
 	(global_label "Mic1"
 		(shape output)
-		(at 71.12 82.55 0)
+		(at 40.64 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1442,7 +1589,7 @@
 		)
 		(uuid "ff2e3fc0-a037-41b5-8ed4-1d0ea70bdfba")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.4595 60.96 0)
+			(at 47.9795 5.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1454,7 +1601,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x04")
-		(at 64.77 80.01 180)
+		(at 34.29 24.13 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1462,7 +1609,7 @@
 		(dnp no)
 		(uuid "4659e000-8075-4b88-8070-e8d37cf9ec22")
 		(property "Reference" "J1"
-			(at 61.468 77.724 0)
+			(at 30.988 21.844 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1470,7 +1617,7 @@
 			)
 		)
 		(property "Value" "Microphone"
-			(at 57.404 80.01 0)
+			(at 26.924 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1478,7 +1625,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-4_P5.08mm"
-			(at 64.77 80.01 0)
+			(at 34.29 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1487,7 +1634,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 64.77 80.01 0)
+			(at 34.29 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1496,7 +1643,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 64.77 80.01 0)
+			(at 34.29 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1527,7 +1674,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 125.73 80.01 0)
+		(at 81.28 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1536,7 +1683,7 @@
 		(fields_autoplaced yes)
 		(uuid "488868c7-2094-48f2-801f-f2ea3609ebd4")
 		(property "Reference" "J2"
-			(at 128.27 78.7399 0)
+			(at 83.82 22.8599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1545,7 +1692,7 @@
 			)
 		)
 		(property "Value" "Talk"
-			(at 128.27 81.2799 0)
+			(at 83.82 25.3999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1554,7 +1701,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm"
-			(at 125.73 80.01 0)
+			(at 81.28 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1563,7 +1710,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 125.73 80.01 0)
+			(at 81.28 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1572,7 +1719,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 125.73 80.01 0)
+			(at 81.28 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1600,7 +1747,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 99.06 72.39 90)
+		(at 143.51 22.86 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1608,7 +1755,7 @@
 		(dnp no)
 		(uuid "7c58f16b-01a3-4951-b8ae-2cd466802d4b")
 		(property "Reference" "J4"
-			(at 97.79 65.786 90)
+			(at 138.684 21.336 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1617,7 +1764,7 @@
 			)
 		)
 		(property "Value" "Ground/Lift"
-			(at 93.98 68.326 90)
+			(at 130.048 23.876 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1626,7 +1773,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm"
-			(at 99.06 72.39 0)
+			(at 143.51 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1635,7 +1782,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 99.06 72.39 0)
+			(at 143.51 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1644,7 +1791,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 99.06 72.39 0)
+			(at 143.51 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1672,7 +1819,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push_DPDT")
-		(at 88.9 115.57 0)
+		(at 36.83 63.5 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1681,7 +1828,7 @@
 		(fields_autoplaced yes)
 		(uuid "e0e63425-c640-4139-8f5e-27875c7e2df9")
 		(property "Reference" "SW1"
-			(at 88.9 101.6 0)
+			(at 36.83 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1689,7 +1836,7 @@
 			)
 		)
 		(property "Value" "SW_Push_DPDT"
-			(at 88.9 104.14 0)
+			(at 36.83 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1697,7 +1844,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_PUSH_E-Switch_FS5700DP_DPDT"
-			(at 88.9 110.49 0)
+			(at 36.83 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1706,7 +1853,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 110.49 0)
+			(at 36.83 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1715,7 +1862,7 @@
 			)
 		)
 		(property "Description" "Momentary Switch, dual pole double throw"
-			(at 88.9 115.57 0)
+			(at 36.83 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1752,7 +1899,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 152.4 80.01 0)
+		(at 109.22 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1761,7 +1908,7 @@
 		(fields_autoplaced yes)
 		(uuid "f92ca335-358b-4712-bfa8-cc7300ace851")
 		(property "Reference" "J3"
-			(at 154.94 78.7399 0)
+			(at 111.76 22.8599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1770,7 +1917,7 @@
 			)
 		)
 		(property "Value" "Out"
-			(at 154.94 81.2799 0)
+			(at 111.76 25.3999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1779,7 +1926,7 @@
 			)
 		)
 		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-3_P5.08mm"
-			(at 152.4 80.01 0)
+			(at 109.22 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1788,7 +1935,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 152.4 80.01 0)
+			(at 109.22 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1797,7 +1944,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 152.4 80.01 0)
+			(at 109.22 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
