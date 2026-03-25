@@ -214,6 +214,7 @@
 		(property "Reference" "J2"
 			(at 5.04 -5.05 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "28dc887b-23c6-4d75-b5fd-d74f516fad3c")
 			(effects
 				(font
@@ -597,7 +598,7 @@
 	(footprint "Logos:fish1"
 		(layer "F.Cu")
 		(uuid "68979de8-319d-4678-94e8-88c4a91ab29b")
-		(at 106.841458 81.564795)
+		(at 106.811458 82.354795)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -965,7 +966,7 @@
 	(footprint "kibuzzard-69BE5D1C"
 		(layer "F.Cu")
 		(uuid "8b5f3d82-54d6-43f7-86dd-1fddd9a993e3")
-		(at 72.62 72.21)
+		(at 72.63 71.89)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiKCIsICJDYXBSaWdodENob2ljZSI6ICIpIiwgIkZvbnRDb21ib0JveCI6ICJVYnVudHVNb25vLUIiLCAiSGVpZ2h0Q3RybCI6IDEuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5TaWxrUyIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNdWx0aUxpbmVUZXh0IjogIkdST1VORC9MSUZUIiwgIlBhZGRpbmdCb3R0b21DdHJsIjogNS4wLCAiUGFkZGluZ0xlZnRDdHJsIjogMC4wLCAiUGFkZGluZ1JpZ2h0Q3RybCI6IDAuMCwgIlBhZGRpbmdUb3BDdHJsIjogNS4wLCAiV2lkdGhDdHJsIjogMS4wLCAiYWR2YW5jZWRDaGVja2JveCI6IGZhbHNlLCAiaW5saW5lRm9ybWF0VGV4dGJveCI6IGZhbHNlLCAibGluZW92ZXJTdHlsZUNob2ljZSI6ICJTcXVhcmUiLCAibGluZW92ZXJUaGlja25lc3NDdHJsIjogMX0=")
 		(property "Reference" "kibuzzard-69BE5D1C"
@@ -1584,6 +1585,7 @@
 		(property "Reference" "J1"
 			(at 7.64 -5.19 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9723aa58-1e6f-4632-8f66-0cd4ed44e92c")
 			(effects
 				(font
@@ -2003,8 +2005,9 @@
 		(descr "simple 3-pin terminal block, pitch 5.08mm, revamped version of bornier3")
 		(tags "terminal block bornier3")
 		(property "Reference" "J4"
-			(at 5.3 4.96 360)
+			(at 5.3 4.96 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "16ff5b46-7cc5-47d4-8cb0-b21b8c7ef9c2")
 			(effects
 				(font
@@ -2014,7 +2017,7 @@
 			)
 		)
 		(property "Value" "Ground/Lift"
-			(at 5.08 5.08 360)
+			(at 5.08 5.08 0)
 			(layer "F.Fab")
 			(uuid "3c28fea4-9966-425c-93bf-46a5fbb0b885")
 			(effects
@@ -2209,7 +2212,7 @@
 			(uuid "8c1ce75f-05e6-447e-a0b8-b5ef8ff0bc2e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 5.08 0 360)
+			(at 5.08 0 0)
 			(layer "F.Fab")
 			(uuid "af1f2ca0-1ba3-4ba6-8b60-33603aca1d3b")
 			(effects
@@ -2278,7 +2281,7 @@
 	(footprint "kibuzzard-69BE5D01"
 		(layer "F.Cu")
 		(uuid "cc59ef26-5a1d-4bf2-8579-6eaff5853c81")
-		(at 107.98 55.21)
+		(at 107.98 55.07)
 		(descr "Generated with KiBuzzard")
 		(tags "kb_params=eyJBbGlnbm1lbnRDaG9pY2UiOiAiQ2VudGVyIiwgIkNhcExlZnRDaG9pY2UiOiAiKCIsICJDYXBSaWdodENob2ljZSI6ICIpIiwgIkZvbnRDb21ib0JveCI6ICJVYnVudHVNb25vLUIiLCAiSGVpZ2h0Q3RybCI6IDEuMCwgIkxheWVyQ29tYm9Cb3giOiAiRi5TaWxrUyIsICJMaW5lU3BhY2luZ0N0cmwiOiAxLjUsICJNdWx0aUxpbmVUZXh0IjogIlRBTEsiLCAiUGFkZGluZ0JvdHRvbUN0cmwiOiA1LjAsICJQYWRkaW5nTGVmdEN0cmwiOiAwLjAsICJQYWRkaW5nUmlnaHRDdHJsIjogMC4wLCAiUGFkZGluZ1RvcEN0cmwiOiA1LjAsICJXaWR0aEN0cmwiOiAxLjAsICJhZHZhbmNlZENoZWNrYm94IjogZmFsc2UsICJpbmxpbmVGb3JtYXRUZXh0Ym94IjogZmFsc2UsICJsaW5lb3ZlclN0eWxlQ2hvaWNlIjogIlNxdWFyZSIsICJsaW5lb3ZlclRoaWNrbmVzc0N0cmwiOiAxfQ==")
 		(property "Reference" "kibuzzard-69BE5D01"
@@ -2410,6 +2413,7 @@
 		(property "Reference" "J3"
 			(at 4.99 -5.15 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6d12def8-13f0-4677-9942-614556060580")
 			(effects
 				(font
@@ -2932,8 +2936,99 @@
 		(layer "Edge.Cuts")
 		(uuid "e73f67d7-3f79-4b52-b0e8-3b5eaf662a5b")
 	)
+	(gr_text "2"
+		(at 72.06 84.31 0)
+		(layer "F.SilkS")
+		(uuid "01edbafd-68ac-4e64-8d83-ef75ca56c621")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 112.62 67.26 0)
+		(layer "F.SilkS")
+		(uuid "1d64e22a-1a3b-4887-bdd6-e5c7af3e0953")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "2"
+		(at 73.79 67.26 0)
+		(layer "F.SilkS")
+		(uuid "316a863c-f21a-4694-b49e-934482cccf6d")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3"
+		(at 85.37 67.26 0)
+		(layer "F.SilkS")
+		(uuid "4cf59fa7-e4c7-4ee9-8b88-60f1ecff6c03")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "4"
+		(at 63.23 67.26 0)
+		(layer "F.SilkS")
+		(uuid "51c72ee1-14f8-41eb-aa1d-527b37efdba7")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3"
+		(at 68.39 67.26 0)
+		(layer "F.SilkS")
+		(uuid "5d4188f2-45fa-40d1-9f1e-21fce3aefdb5")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 78.62 67.26 0)
+		(layer "F.SilkS")
+		(uuid "65eb692d-50af-4b9f-9ba8-a09076eef2c0")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Talkback Pedal - TB1"
-		(at 99.32 70.86 0)
+		(at 99.29 71.76 0)
 		(layer "F.SilkS")
 		(uuid "750017cf-6f5c-4007-8715-ae0374b11087")
 		(effects
@@ -2945,8 +3040,34 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "2"
+		(at 107.43 67.26 0)
+		(layer "F.SilkS")
+		(uuid "a100bc64-223f-4b11-9444-50d207dcee67")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "3"
+		(at 102.33 67.26 0)
+		(layer "F.SilkS")
+		(uuid "a2a1a8d3-e7c3-4fcc-80bd-22fb1962c2de")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "rmadrigalmontes@gmail.com"
-		(at 99.32 77.21 0)
+		(at 99.26 78.03 0)
 		(layer "F.SilkS")
 		(uuid "b3c1e336-9be4-48c3-8297-a3e3a5325bc8")
 		(effects
@@ -2958,13 +3079,65 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "3"
+		(at 77.36 84.31 0)
+		(layer "F.SilkS")
+		(uuid "c01849ce-e5a6-48f3-a031-97ce9f275fac")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 95.67 67.26 0)
+		(layer "F.SilkS")
+		(uuid "d0fdcb2a-c790-420f-8913-bae091e4cce8")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "1"
+		(at 67.04 84.31 0)
+		(layer "F.SilkS")
+		(uuid "d30ffe16-8f76-42b2-afad-e8fdc4fa78c8")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Designed by:\nRodrigo Madrigal Montes"
-		(at 99.32 74.73 0)
+		(at 99.29 75.96 0)
 		(layer "F.SilkS")
 		(uuid "d667b189-ba66-4977-9a40-1753ae21849c")
 		(effects
 			(font
 				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "2"
+		(at 90.53 67.26 0)
+		(layer "F.SilkS")
+		(uuid "e0c11230-3679-4c2e-bd29-7396ef10a312")
+		(effects
+			(font
+				(size 1.2 1.2)
 				(thickness 0.2)
 				(bold yes)
 			)
