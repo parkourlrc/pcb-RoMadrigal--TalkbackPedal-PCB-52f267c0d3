@@ -473,9 +473,9 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/3Dmodels/Screw-Terminal-P5.08_3_Pin.step"
+		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-3_P5.08mm.step"
 			(offset
-				(xyz 2.6 -3.6 0)
+				(xyz 2.54 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -1865,20 +1865,9 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-2_P5.08mm.step"
+		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-4_P5.08mm.step"
 			(offset
-				(xyz 2.5 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-2_P5.08mm.step"
-			(offset
-				(xyz 12.7 0 0)
+				(xyz 2.54 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2266,9 +2255,9 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/3Dmodels/Screw-Terminal-P5.08_3_Pin.step"
+		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-3_P5.08mm.step"
 			(offset
-				(xyz 2.6 -3.6 0)
+				(xyz 2.54 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -2672,9 +2661,9 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KIPRJMOD}/3Dmodels/Screw-Terminal-P5.08_3_Pin.step"
+		(model "${KIPRJMOD}/3Dmodels/TerminalBlock_bornier-3_P5.08mm.step"
 			(offset
-				(xyz 2.6 -3.6 0)
+				(xyz 2.54 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
