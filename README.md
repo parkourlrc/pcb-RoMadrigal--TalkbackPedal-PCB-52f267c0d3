@@ -101,7 +101,7 @@ Además, se agregaron zonas de serigrafía, agujeros de montaje, así como texto
 
 <div align="center">
 
-| ![Vista 3D Frontal de la PCB](images/Front_3D_nc.png) |
+| ![Vista 3D Frontal de la PCB](images/PCB_3D_Front.png) |
 |:--:|
 | *Vista 3D Frontal de la PCB en KiCad* |
 
@@ -109,7 +109,7 @@ Además, se agregaron zonas de serigrafía, agujeros de montaje, así como texto
 
 <div align="center">
 
-| ![Vista 3D Trasera de la PCB](images/Back_3D_nc.png) |
+| ![Vista 3D Trasera de la PCB](images/PCB_3D_Back.png) |
 |:--:|
 | *Vista 3D Frontal de la PCB en KiCad* |
 
@@ -117,7 +117,7 @@ Además, se agregaron zonas de serigrafía, agujeros de montaje, así como texto
 
 <div align="center">
 
-| ![Vista 3D Lateral de la PCB](images/Side_3D.png) |
+| ![Vista 3D Lateral de la PCB](images/PCB_3D_Lateral.png) |
 |:--:|
 | *Vista 3D Lateral de la PCB en KiCad* |
 
