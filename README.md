@@ -1,5 +1,5 @@
 # TalkbackPedal-PCB
-PCB de un pedal Talkback con una entrada de audio y dos salidas, donde se la señal de entrada cambia de salida mientras se mantiene presionado el pedal
+PCB de un pedal Talkback con una entrada de audio y dos salidas, donde se la señal de entrada cambia de salida mientras se mantiene presionado el pedal.
 
 Este repositorio y sus contenidos fueron diseñados por:
 
@@ -13,7 +13,7 @@ Este repositorio y sus contenidos fueron diseñados por:
 
 ## Agradecimientos a  <img src="images/PCBwayLogo.png" alt="PCBWay_Logo" width="100" height="50">
 
-El proyecto presentado fue posible gracias al valioso respaldo de **PCBWay**, a quienes extendio mi más sincero agradecimiento. Las PCBs entregadas mostraron ser de una excelente calidad durante las pruebas realizadas, además de que el acabado es impecable, brindando exactamente el resultado que esperaba.
+El proyecto presentado fue posible gracias al valioso respaldo de **PCBWay**, a quienes extiendo mi más sincero agradecimiento. Las PCBs entregadas mostraron ser de una excelente calidad durante las pruebas realizadas, además de que el acabado es impecable, brindando exactamente el resultado que esperaba.
 
 De igual manera agradezco al equipo encargado de la atención al cliente, los cuales están siempre disponibles para brindar el apoyo solicitado de forma rápida y asertiva. 
 
