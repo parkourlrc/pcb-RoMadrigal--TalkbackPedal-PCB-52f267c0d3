@@ -75,6 +75,21 @@ Una vez concluido en esamblaje del pedal se realizó una prueba para verificar s
 
 -->
 
+## Organización y contenido de los directorios 
+
+Este repositorio está estructurado de la siguiente manera:
+
+```
+EnvironmentalMonitor-PCB-IE0499
+│
+├── kicad_project/   → Archivos de diseño en KiCad
+├── outputs/         → Archivos de fabricación y ensamblaje
+├── images/          → Imágenes utilizadas en el README
+└── README.md
+```
+
+Si se desea utilizar este diseño y manufacturarlo por medio de un fabricante se deben comprimir los archivos incluidos en la carpeta `outputs` en un archivo `.zip` y este se puede cargar en la página del fabricante para ordenar la fabricación de la PCB.
+
 ## Diseño de la PCB
 
 Una vez simulado y definido el circuito final, se diseñó la PCB en *KiCad* con una arquitectura de **dos capas**, las cuales se distribuyen de la siguiente manera:
