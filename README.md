@@ -61,6 +61,8 @@ Una vez recibidas las placas de PCBWay, se procedió con el ensamblaje manual de
 
 </div>
 
+<!--
+
 Una vez concluido en esamblaje del pedal se realizó una prueba para verificar su correcto funcionamiento, dicha prueba se muestra a continuación:
 
 <p align="center">
@@ -71,6 +73,7 @@ Una vez concluido en esamblaje del pedal se realizó una prueba para verificar s
   <em>Demostración del pedal operativo</em>
 </p>
 
+-->
 
 ## Diseño de la PCB
 
