@@ -75,6 +75,8 @@ Una vez concluido en esamblaje del pedal se realizó una prueba para verificar s
 
 -->
 
+Recomiendo sus servicios para estudiantes, profesionales y cualquier persona interesada en manufacturar PCBs de alta calidad. Más información en [pcbway.com](https://www.pcbway.com).
+
 ## Organización y contenido de los directorios 
 
 Este repositorio está estructurado de la siguiente manera:
